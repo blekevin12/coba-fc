@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+   <style>
+
+    
+
+
+
+        body{
+            font-family:Arial;
+            margin:0;
+            background:#f4f4f4;
+            text-align:center;
+        }
+        .photo{
+            width:250px;
+            margin-top:30px;
+        }
+        .profil h1{
+            font-size:28px;
+        }
+        .infos{
+            display:flex;
+            justify-content:center;
+            gap:40px;
+            margin-top:20px;
+        }
+        .label{
+            font-weight:bold;
+            font-size:14px;
+            color:gray;
+        }
+        .terrain img{
+            width:300px;
+            margin-top:30px;
+        }
+        .stats{
+            margin-top:40px;
+        }
+        .stat-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            max-width:400px;
+            margin:auto;
+        }
+        .stat-grid h3{
+            font-size:32px;
+         margin:0;
+        }
+        .stat-grid p{
+            color:gray;
+        }
+    </style>
+</head>
+<body>
+ 
+
+
+
+    <div class="container">
+        <div class="row">
+            <div class="col-4">
+                <div class="profil">
+                    <img class="photo" id="photo">
+                    <h1 id="nom"></h1>
+                    <div class="infos">
+                        <div>
+                            <p class="label" >Date de naissance</p>
+                            <p id="naissance"></p>
+                        </div>
+                        <div>
+                            <p class="label">Nationalité</p>
+                            <p id="nationalite"></p>
+                        </div>
+                        <div>
+                            <p class="label">Taille</p>
+                            <p id="taille"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="terrain">
+                    <h2>POSTE:</h2>
+                    <p id="poste"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="stats">
+        <h2>Statistiques saison 2025-2026</h2>
+        <div class="stat-grid">
+            <div>
+                <h3 id="matchs"></h3>
+                <p>Matchs</p>
+            </div>
+            <div>
+                <h3 id="minutes"></h3>
+                <p>Minutes</p>
+            </div>
+            <div>
+                <h3 id="buts"></h3>
+                <p>Buts</p>
+            </div>
+            <div>
+                <h3 id="assists"></h3>
+                <p>Passes</p>
+            </div>
+        </div>
+    </div>
+    <script src="mainfichejoueu.js"></script>
+</body>
+</html>
